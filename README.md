@@ -1,16 +1,13 @@
-## Day 2: Tailwind CSS and Responsive UI
+### Day 3 – Interactive Product Catalog
 
-### Tasks Completed
+Built an interactive product catalog using React and Tailwind CSS.
 
-- Installed and configured Tailwind CSS with Vite.
-- Styled Header, Card and Footer components using Tailwind CSS.
-- Used Flexbox and Grid for layout.
-- Added responsive designs for mobile and desktop.
-- Added hover and focus effects to buttons and links.
+**Features:**
 
-### Technologies Used
-
-- React
-- Tailwind CSS
-- JavaScript
-- Vite
+- Displayed products using reusable components.
+- Added product search functionality.
+- Added category-based filtering.
+- Used React `useState` to manage state.
+- Used props to pass data between components.
+- Added a "No products found" message.
+- Created a responsive product grid.
