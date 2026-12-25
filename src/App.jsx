@@ -1,13 +1,9 @@
-import Card from "./Components/Card.jsx";
-import Footer from "./Components/Footer.jsx";
-import Header from "./Components/Header.jsx";
+import ProductCatalog from "./Components/ProductCatalog.jsx";
 
 function App() {
   return (
     <>
-      <Header />
-      <Card />
-      <Footer />
+      <ProductCatalog />
     </>
   );
 }
