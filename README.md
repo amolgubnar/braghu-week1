@@ -1,13 +1,19 @@
-### Day 3 – Interactive Product Catalog
+### Day 4: Customer Feedback Form
 
-Built an interactive product catalog using React and Tailwind CSS.
+A responsive feedback form built using React and Tailwind CSS.
 
-**Features:**
+## Features
 
-- Displayed products using reusable components.
-- Added product search functionality.
-- Added category-based filtering.
-- Used React `useState` to manage state.
-- Used props to pass data between components.
-- Added a "No products found" message.
-- Created a responsive product grid.
+- Controlled inputs
+- Form validation
+- Error messages
+- Success popup
+- Form reset
+
+## Tech Stack
+
+React.js, JavaScript, Tailwind CSS, Vite
+
+## Concepts Learned
+
+Props, useState, State Lifting, Form Handling, Conditional Rendering
