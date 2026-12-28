@@ -1,26 +1,19 @@
-## Day 5: API Data Fetching
+## Day 6: Client Routing & Navigation
 
-A React application that fetches and displays public posts using the JSONPlaceholder API.
+## About
+
+A multi-page React application built using React Router DOM.
 
 ## Features
 
-- Fetch posts from a public API
-- Display posts dynamically
-- Loading skeleton animation
-- Error handling
-- Retry button
+- Home, About, Details and Contact pages
+- Navigation between pages
+- Dynamic route parameters
+- 404 Page Not Found
 
 ## Technologies Used
 
 - React.js
 - JavaScript
+- React Router DOM
 - Tailwind CSS
-- JSONPlaceholder API
-
-## Concepts Learned
-
-- useEffect Hook
-- useState Hook
-- Fetch API
-- Async/Await
-- Loading and Error States
